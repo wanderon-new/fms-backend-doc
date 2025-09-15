@@ -108,17 +108,17 @@ LOG_LEVEL=info
 
 ### Backend Framework
 
-- **Runtime**: Node.js 18
-- **Language**: TypeScript 4.6
-- **Framework**: Express.js
+- **Runtime**: Node.js 22 (Open Source)
+- **Language**: TypeScript 4.6 (Open Source)
+- **Framework**: Express.js (Open Source)
 - **Validation**: Zod schema validation
 - **Authentication**: JWT with Redis session storage
 
 ### Databases
 
-- **Primary Database**: MongoDB (FMS data)
-- **Secondary Database**: MongoDB (Bookings data)
-- **Cache & Sessions**: Redis
+- **Primary Database**: MongoDB (FMS data) (Open Source)
+- **Secondary Database**: MongoDB (Bookings data) (Open Source)
+- **Cache & Sessions**: Redis 5.4.1 (Open Source)
 - **File Storage**: AWS S3
 
 ### External Integrations
@@ -140,6 +140,10 @@ LOG_LEVEL=info
 - **Code Quality**: ESLint + Prettier
 - **Logging**: Pino structured logging with rotation
 - **Type Checking**: TypeScript strict mode
+
+### Hoisting
+- **Backend Code**: DigitalOcean
+- **MongoDB**: Mongodb Atlas
 
 ## Other Documentations
 
